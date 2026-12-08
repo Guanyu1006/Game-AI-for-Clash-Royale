@@ -3,12 +3,14 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 install_ml=false
 install_research=false
+code_only=false
 for option in "$@"; do
   case "$option" in
     --ml) install_ml=true ;;
     --research) install_research=true ;;
+    --code-only) code_only=true ;;
     -h|--help)
-      printf 'Usage: bash tools/cloud/bootstrap.sh [--ml] [--research]\n\n--ml installs CPU Torch; --research installs Parquet/Gymnasium tools.\nFlags can be combined in either order. All files stay inside this repository.\n'
+      printf 'Usage: bash tools/cloud/bootstrap.sh [--code-only] [--ml] [--research]\n\n--code-only skips asset restoration and workbench checks.\n--ml installs CPU Torch.\n--research installs Parquet/Gymnasium tools.\nAll files stay inside this repository.\n'
       exit 0 ;;
     *) printf 'Unknown bootstrap option: %s\n' "$option" >&2; exit 2 ;;
   esac
@@ -29,6 +31,11 @@ if [ "$install_ml" = true ]; then
 fi
 if [ "$install_research" = true ]; then
   "$py" -m pip install --disable-pip-version-check -r requirements-codespaces-research.txt
+fi
+if [ "$code_only" = true ]; then
+  "$py" -c 'import numpy'
+  printf '\nCode environment ready. Data access is documented in docs/CRFORGE_WORKSPACE_ZH.md.\n'
+  exit 0
 fi
 "$py" tools/cloud/workspace.py restore
 "$py" tools/cloud/workspace.py doctor

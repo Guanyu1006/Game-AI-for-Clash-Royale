@@ -1,0 +1,33 @@
+{
+  "index": "outputs/royale-expert-corpus-20261208/ai-novel/cache/clean-index.json",
+  "index_sha256": "722151aa3edbd217a5451f0b50d2c6502835504c2d909ad672b1639f5af0ba74",
+  "coverage": {
+    "train": {
+      "games": 320,
+      "decks": 140,
+      "matchups": 210,
+      "positions": 462112,
+      "actions": 16341,
+      "seats_by_teacher": {
+        "lily-il": 236,
+        "lily-ppo": 204,
+        "v1-guided": 200
+      }
+    },
+    "validation": {
+      "games": 14,
+      "decks": 21,
+      "matchups": 11,
+      "positions": 17768,
+      "actions": 620,
+      "seats_by_teacher": {
+        "lily-ppo": 7,
+        "lily-il": 13,
+        "v1-guided": 8
+      }
+    }
+  },
+  "loader_train_seats": 640,
+  "loader_validation_seats": 28,
+  "sample_trajectory_reads": 4
+}

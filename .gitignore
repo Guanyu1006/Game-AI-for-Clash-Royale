@@ -53,6 +53,12 @@ node_modules/
 /research/replays/
 /models/
 /data/
+/checkpoints/
+/cache/
+/runtime/
+/src/crforge/
+/src/towerbench-eval/
+/src/towerbench-lily/
 /third_party/
 /references/
 /参考文献/

@@ -4,6 +4,10 @@
 
 ## 文件入口
 
+- [独立基座 v2 的阶段赛果与下一轮训练选择](../ROYALE_BASE_V2_RESULTS_ZH.md)。包含两个训练种子、逐对手胜率、训练轨迹去重和 1,024 局塔伤重放。
+- [独立基座架构、数据与训练预算](../ROYALE_BASE_MODEL_DESIGN_ZH.md)。包括强模型权重核验、三档网络、学校 RTX 4090 实测和容量对照设计。
+- [Royale v1 训练、棋力与陌生卡组诊断](../ROYALE_V1_TRAINING_ZH.md)。包括独立策略、强模型提议版、封存赛成绩与三种子对照。
+- [强 AI 架构与自主策略设计](STRONG_AI_ARCHITECTURE_AND_REDESIGN_ZH.md)。拆解五套皇室战争 AI 和固定卡组推演论文，结合 OpenAI Five、AlphaStar、Minecraft VPT 及团队回放，设计对手建模、候选推演与陪练联赛。
 - [AI 20 胜、榜首事件及技术路线核查](CLASH_ROYALE_AI_20261113_ZH.md)：2026-11-13，区分账号成绩、作者自报、公开代码与尚未验证的关联；附[远端与上游同步说明](../UPSTREAM_SYNC_20261113_ZH.md)。
 - [大厂游戏 AI 论文的评价方法与皇室战争迁移设计](BIG_TECH_GAME_AI_EVALUATION_ZH.md)：OpenAI Five、VPT、Dreamer、SIMA、MineDojo、Voyager及微软、腾讯、索尼相关评价设计。
 - [皇室战争 AI 系统评测调研与 Benchmark 设计草案](BENCHMARK_DESIGN_ZH.md)：2026-10-18新增，直接相关论文、评价方法迁移、实验矩阵、统计与论文证据设计。

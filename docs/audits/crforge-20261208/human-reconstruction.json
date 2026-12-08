@@ -1,0 +1,39 @@
+{
+  "submitted": 192,
+  "source_actions": 12914,
+  "metrics": {
+    "converted": 192,
+    "fault_free": 191,
+    "winner_match": 174,
+    "crowns_and_winner": 165,
+    "all_tower_hp_exact": 91,
+    "all_commands_on_time_at_point": 122,
+    "no_dropped_and_result": 150
+  },
+  "strict_candidates": 77,
+  "complete_legal_5tick_label_sets": 26,
+  "label_totals": {
+    "replays": 77,
+    "refused": 0,
+    "decisions": 65767,
+    "rows": 131534,
+    "commands": 4955,
+    "plays": 4747,
+    "abilities": 208,
+    "labelled": 4952,
+    "label_masked": 113,
+    "collisions": 3,
+    "inexpressible": 0,
+    "not_in_hand": 0,
+    "ability_unit_unknown": 0,
+    "option_differs": 0,
+    "point_unmatched": 0,
+    "given_as_recorded": 0,
+    "refused_at_giving": 0,
+    "point_moved": 0,
+    "not_modelled_at_giving": 0,
+    "after_end": 0,
+    "order_differs": 56,
+    "rows_unpromised": 0
+  }
+}

@@ -1,5 +1,7 @@
 # 上传 GitHub、进入 Codespaces、和朋友一起开发
 
+> **当前 crforge 工作区（2026-12-08）** · 公共仓库保存可复用代码和小型验收记录，Codespaces 用于协同开发与 CPU 检查，学校项目提供完整运行环境和数据。相关入口见 [crforge 研发工作区](CRFORGE_WORKSPACE_ZH.md)。
+
 > **2026-11-13 训练与截图续作：** 新的配对数据、时序策略、历史联赛、已训练权重与设备闭环入口见[本轮交付说明](ARENA_NEXT_DELIVERY_ZH.md)。代码与小型审计随 Git 同步；原始高手视频、完整训练轨迹、VM 和环境保留在当前工作区，下载清单与采集命令可重建。当前没有可供同步的朋友新重构提交；后续共同开发仍从最新 `main` 开始。
 
 > **2026-11-07 主分支同步：** 共同开发基线统一为 `main`；原 `dev/main-start-20261020` 的已有实现与提交历史保留。最新变更、运行方法及验证范围见[主分支同步说明](MAIN_SYNC_20261107_ZH.md)。下方旧日期的分支操作属于历史记录，新开发请从最新 `main` 建分支。
@@ -80,23 +82,23 @@ ZIP、`.tmp/`、环境、缓存和新生成结果都被忽略。不要使用 `gi
 
 导入完成后，在 VS Code 按 `Ctrl+Shift+P`，执行 **Codespaces: Rebuild Container**（也可能显示 Dev Containers: Rebuild Container）。
 
-配置使用 Linux/Python3.12。初始化脚本会在仓库内创建 `.venv-cloud/`，安装 NumPy2.2.6 和官方 CPU Torch2.6.0，校验/恢复资产，然后运行检查。首次需要下载依赖，终端完成前不要启动第二次安装。历史 Windows `requirements.lock` 不改写，也不用于这次 Linux 安装。
+新建容器使用 Linux 和 Python 3.12。默认执行 `bash tools/cloud/bootstrap.sh --code-only`，在仓库内创建 `.venv-cloud/` 并安装 NumPy 2.2.6。历史工作台的样例恢复和额外依赖按需执行。正式语料、权重和回放在学校项目存放。[数据下载与取用说明](CRFORGE_WORKSPACE_ZH.md#下载和取用数据)
 
-完成后：
+需要复现旧工作台的 NumPy 样例时，恢复 Git 内已有的小型资产再运行检查。
 
 ```bash
-source .venv-cloud/bin/activate
+.venv-cloud/bin/python tools/cloud/workspace.py restore
 .venv-cloud/bin/python tools/cloud/workspace.py doctor
 .venv-cloud/bin/python tools/cloud/workspace.py test
 ```
 
-若自动安装中断，可恢复运行：
+需要旧工作台的 CPU GRU 和 Parquet 路线时，手动安装额外依赖并恢复样例。
 
 ```bash
-bash tools/cloud/bootstrap.sh --ml
+bash tools/cloud/bootstrap.sh --ml --research
 ```
 
-只需要轻量 NumPy 路线时，运行 `bash tools/cloud/bootstrap.sh`；GRU训练需 `--ml`。这只影响当前 Codespace，不修改本地 Windows 虚拟环境。
+若默认初始化中断，重新运行 `bash tools/cloud/bootstrap.sh --code-only`。
 
 ## 4. 先跑一次真实训练和推理
 

@@ -1,0 +1,55 @@
+{
+  "by_source": {
+    "train/lily-il/lily-ppo": {
+      "paired_seeds": 6500
+    },
+    "prefix/lily-il/lily-ppo": {
+      "paired_seeds": 1625
+    },
+    "train/lily-ppo/v1-guided": {
+      "paired_seeds": 1500
+    },
+    "prefix/lily-ppo/v1-guided": {
+      "paired_seeds": 375
+    },
+    "train/lily-ppo/lily-ppo": {
+      "paired_seeds": 1000,
+      "duplicate_games": 1000,
+      "duplicate_decision_positions": 1605112,
+      "duplicate_issued_actions": 62505
+    },
+    "prefix/lily-ppo/lily-ppo": {
+      "paired_seeds": 250,
+      "duplicate_games": 250,
+      "duplicate_decision_positions": 403100,
+      "duplicate_issued_actions": 15656
+    },
+    "train/lily-il/lily-il": {
+      "paired_seeds": 1000,
+      "duplicate_games": 1000,
+      "duplicate_decision_positions": 1526928,
+      "duplicate_issued_actions": 52512
+    },
+    "prefix/lily-il/lily-il": {
+      "paired_seeds": 250,
+      "duplicate_games": 250,
+      "duplicate_decision_positions": 376976,
+      "duplicate_issued_actions": 13085
+    },
+    "validation/lily-il/lily-ppo": {
+      "paired_seeds": 128
+    }
+  },
+  "unique_trajectories": {
+    "train": 18000,
+    "prefix": 4500,
+    "validation": 256
+  },
+  "unique_unordered_deck_pairs": {
+    "train": 6286,
+    "prefix": 2218,
+    "validation": 111
+  },
+  "train_validation_trace_overlap": 0,
+  "trajectory_identity": "SHA256 of seat-ordered decks, issued actions for both seats, all recorded state hashes, terminal tick and crowns; game ID omitted"
+}

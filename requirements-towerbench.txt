@@ -1,0 +1,11 @@
+# Linux CPython 3.12 environment for the pinned crforge research project.
+# Set PYTHONPATH to ofthevalley/clash-ai commit f7201eea9c9bf0d77805d5c60bbbbee197369a6b.
+# Java 21 and tables 16.635.8 are built from the crforge commit below.
+numpy==2.2.6
+torch==2.11.0
+JPype1==1.8.1
+pyarrow==19.0.1
+gymnasium==1.4.0
+pettingzoo==1.28.0
+crforge-env @ git+https://github.com/voonhous/crforge.git@1f4243c4aec474199ba83edc329b651686c350c6#subdirectory=python
+towerbench @ git+https://github.com/ofthevalley/towerbench-eval.git@a38524bb84cc50879ad7b4d152b5cdc4bdaae972

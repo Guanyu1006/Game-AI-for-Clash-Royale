@@ -2,6 +2,8 @@
 # Royale Lab：Codex 开发约定
 
 - 用中文解释变更、运行方法和验证结果。先读 README.md 与 docs/GITHUB_CODESPACES_ZH.md；涉及阶段三再读 CODEX_PHASE3_PROMPT.txt。
+- 后续策略、教学数据、训练与评测以 `arena_lab/` 的 crforge 主线为准。先读 `docs/CRFORGE_WORKSPACE_ZH.md`，已有成绩以固定的 16.635.8 卡表和对应评测协议为准。
+- GitHub 保存源码、依赖版本、说明和经审查的小样例。学校项目保存正式语料、权重、训练断点与完整回放。Codespaces 用于改代码和小规模 CPU 验证。
 - 当前仓库同时保留 royale_ai/royale_lab 的近似基线、royale_phase2 固定版本平台、royale_phase3 研究代码。不要混淆各自的引擎、实验和验收结果。
 - Codespaces 解释器是仓库内 .venv-cloud/bin/python。用显式路径调用，不能假定激活了交互终端就会影响工具启动的其他进程。
 - 基本检查：.venv-cloud/bin/python tools/cloud/workspace.py doctor；测试：同入口 test；保存样例推理：infer、infer-gru；训练：train --epochs 2、train-gru --epochs 2；研究页面：serve。

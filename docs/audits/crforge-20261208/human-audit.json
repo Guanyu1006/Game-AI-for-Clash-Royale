@@ -1,0 +1,157 @@
+{
+  "sources": {
+    "nov15": {
+      "rows": 156160,
+      "source_events": 10976839,
+      "drop_missing_playing_side": 168,
+      "unique_indexed": 155992,
+      "indexed_events": 10975771
+    },
+    "original": {
+      "rows": 252238,
+      "source_events": 17836160,
+      "drop_missing_playing_side": 573,
+      "unique_indexed": 251665,
+      "indexed_events": 17833318
+    }
+  },
+  "all_indexed": {
+    "games": 407657,
+    "complete_decks": 78619,
+    "complete_deck_matchups": 298311,
+    "base_cards": 123,
+    "tower_troops": [
+      "cannoneer",
+      "dagger-duchess",
+      "royal-chef",
+      "tower-princess"
+    ],
+    "style_signals": {
+      "drill": 32310,
+      "hog_cycle": 81216,
+      "bait": 95154,
+      "golem": 86134,
+      "bridge_pressure": 119659,
+      "giant": 131987,
+      "graveyard": 50968,
+      "royal_hogs": 51394,
+      "miner_control": 50980,
+      "siege": 59106,
+      "balloon": 63602,
+      "lava": 29963,
+      "split_lane": 40186,
+      "royal_giant": 24143
+    },
+    "group_counts": {
+      "ultimate_champion": 72250,
+      "Ultimate Champion": 47172,
+      "Grand Challenge": 9042,
+      "Royal Champion": 35456,
+      "grand_challenge_10_to_12": 429,
+      "Grand Champion": 365,
+      "Ranked": 207471,
+      "1v1 Battle": 17471,
+      "Ladder": 8050,
+      "1v1": 888,
+      "Classic Challenge": 2665,
+      "1v1 Showdown": 1502,
+      "Normal Battle": 4896
+    },
+    "scenes": {
+      "engaged_by_30": 399653,
+      "plays_30_60": 405841,
+      "buildings_30_60": 187756,
+      "spells_30_60": 320197,
+      "replies_within_2s_30_60": 285404,
+      "overtime_plays": 240854,
+      "heldout_deck": 102789
+    }
+  },
+  "rank_verified_candidate_pool": {
+    "games": 72679,
+    "complete_decks": 16805,
+    "complete_deck_matchups": 60369,
+    "base_cards": 123,
+    "tower_troops": [
+      "cannoneer",
+      "dagger-duchess",
+      "royal-chef",
+      "tower-princess"
+    ],
+    "style_signals": {
+      "drill": 6852,
+      "hog_cycle": 13745,
+      "giant": 30576,
+      "bait": 16125,
+      "bridge_pressure": 20146,
+      "royal_hogs": 7939,
+      "golem": 18803,
+      "miner_control": 7757,
+      "split_lane": 8300,
+      "graveyard": 9225,
+      "siege": 10077,
+      "lava": 3819,
+      "balloon": 6553,
+      "royal_giant": 3553
+    },
+    "group_counts": {
+      "ultimate_champion": 72250,
+      "grand_challenge_10_to_12": 429
+    },
+    "scenes": {
+      "engaged_by_30": 71411,
+      "plays_30_60": 72463,
+      "buildings_30_60": 34495,
+      "spells_30_60": 56814,
+      "replies_within_2s_30_60": 51007,
+      "overtime_plays": 43800,
+      "heldout_deck": 0
+    }
+  },
+  "priority_selection": {
+    "games": 12000,
+    "complete_decks": 7434,
+    "complete_deck_matchups": 11898,
+    "base_cards": 123,
+    "tower_troops": [
+      "cannoneer",
+      "dagger-duchess",
+      "royal-chef",
+      "tower-princess"
+    ],
+    "style_signals": {
+      "hog_cycle": 1803,
+      "siege": 1650,
+      "giant": 4586,
+      "golem": 2926,
+      "graveyard": 1345,
+      "bridge_pressure": 3880,
+      "split_lane": 1590,
+      "drill": 1054,
+      "royal_hogs": 1366,
+      "bait": 3102,
+      "royal_giant": 486,
+      "miner_control": 1438,
+      "lava": 693,
+      "balloon": 1195
+    },
+    "group_counts": {
+      "grand_challenge_10_to_12": 429,
+      "ultimate_champion": 11571
+    },
+    "scenes": {
+      "engaged_by_30": 11816,
+      "plays_30_60": 11969,
+      "buildings_30_60": 5422,
+      "spells_30_60": 9170,
+      "replies_within_2s_30_60": 8129,
+      "overtime_plays": 7110,
+      "heldout_deck": 0
+    }
+  },
+  "frozen_eval_base_decks_distinct": 59,
+  "dedup_rule": "whole match: side-swap invariant eight cards/forms, tower, crowns and ordered 20 Hz card/ability calls",
+  "scene_rule": "observed commands. Quick replies are opposite-seat plays 1–40 ticks apart; purpose and success remain unlabelled.",
+  "deck_count_rule": "unordered eight card identities with forms and tower troop; card levels are still in raw payload",
+  "index_rule": "file and zero-based replay-table row point to the full source payload"
+}
